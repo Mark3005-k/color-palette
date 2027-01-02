@@ -8,7 +8,7 @@ export interface Color {
 }
 
 export interface Palette {
-    id: number
+    id: string
     title: string
     colors: Color[]
     createdAt: number
